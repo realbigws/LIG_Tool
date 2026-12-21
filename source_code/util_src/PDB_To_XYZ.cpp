@@ -460,9 +460,10 @@ void PDB_To_XYZ(string &pdb,FILE *fp,
 		if(!getline(fin,buf,'\n'))break;
 		len=(int)buf.length();
 		if(len<3)continue;
-		//check TER
+		//check END
 		temp=buf.substr(0,3);
-		if(temp=="TER"||temp=="END")break;
+		//if(temp=="TER"||temp=="END")break;
+		if(temp=="END")break;
 		//check ATOM
 		if(len<4)continue;
 		temp=buf.substr(0,4);

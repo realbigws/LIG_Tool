@@ -24,8 +24,9 @@ util:
 	$(CXX) $(UTILS)XYZ_To_PDB.cpp $(FLAG) -o XYZ_To_PDB
 	$(CXX) $(UTILS)XYZ_Gen_Feature.cpp $(FLAG) -o XYZ_Gen_Feature
 	$(CXX) $(UTILS)XYZ_DCCnDCA.cpp $(FLAG) -o XYZ_DCCnDCA
+	$(CXX) $(UTILS)Mapping_Label_filter.cpp $(FLAG) -o Mapping_Label_filter
 	mkdir -p ../util
-	mv Chemical_Component_Dictionary XYZ_ContResi PDB_To_XYZ XYZ_To_PDB XYZ_Gen_Feature XYZ_DCCnDCA ../util/
+	mv Chemical_Component_Dictionary XYZ_ContResi PDB_To_XYZ XYZ_To_PDB XYZ_Gen_Feature XYZ_DCCnDCA Mapping_Label_filter ../util/
 
 # clean all the temp files
 clean:

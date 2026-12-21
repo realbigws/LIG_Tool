@@ -1,0 +1,15 @@
+# LIG_Tool CCD override table (example)
+#
+# Format: id <TAB> pdbx <TAB> cameo   (no header line)
+#   id    : 3-letter CCD component id as written in the PDB HETATM resName column
+#   pdbx  : CCD "_chem_comp.pdbx_type" (HETAIN, HETAI, ATOMN, ATOMP, ...); free text is
+#           accepted but keeping the real type makes the table self-documenting
+#   cameo : CAMEO ligand class used by LIG_Tool's "-t" filter: I / O / P / N / X
+#
+# Lines starting with '#' and blank lines are ignored.
+# Duplicate ids are a hard error (fail fast) - keep the file generated, not hand-merged.
+#
+# The two ids below are PLACEHOLDERS (not real CCD codes). Replace this file with the
+# output of util/gen_ccd_tsv.py for production use.
+QZ9	HETAIN	I
+ZJZ	HETAIN	O
