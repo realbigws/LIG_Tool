@@ -176,14 +176,12 @@ LIG_Tool/
 
 ## Related Projects
 
-- [Canonical_PDB_Corpus](https://github.com/realbigws/Canonical_PDB_Corpus) — Preserve-first canonical corpus of 247,160 experimental PDB structures (Zenodo DOI `10.5281/zenodo.25159427`)
 - [PDB_Load](https://github.com/realbigws/PDB_Load) — Fast protein/DNA/RNA PDB normalization utility
 - [PDB_Tool](https://github.com/realbigws/PDB_Tool) — Protein PDB slicing, reconstruction, and structural feature extraction
 - [Complex_Tool](https://github.com/realbigws/Complex_Tool) — Intra-/inter-chain contact extraction for protein and protein–nucleic acid complexes
 
 ---
 
-## Author & Funding
+## Author
 
 - **Author**: Sheng Wang, Shanghai Zelixir Biotech, Shanghai, China (`wangsheng@zelixir.com`)
-- **Funding**: National Key R&D Program of China (`2023YFA0915500` to S.W.)
